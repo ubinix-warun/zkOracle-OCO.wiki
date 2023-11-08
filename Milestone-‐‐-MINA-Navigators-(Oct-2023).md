@@ -1,6 +1,5 @@
-# Join Mina Navigators (Oct 2023)
+# the zkApps Hackathon & Grant -- [Mina Navigators Program](https://minaprotocol.com/blog/mina-navigators-zk-grants-program)
 
-the zkApps Hackathon & Grant -- [Mina Navigators Program](https://minaprotocol.com/blog/mina-navigators-zk-grants-program)
 > TBD: Best use case that suits Mina's native propoerties
 > TBD: Best reuse of modular code
 >> IoT: provable SW updates.
