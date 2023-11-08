@@ -10,16 +10,16 @@
       * [Consumer](https://github.com/smartcontractkit/chainlink/blob/develop/contracts/src/v0.7/tests/Consumer.sol)
       * [Oracle](https://github.com/smartcontractkit/chainlink/blob/master/contracts/src/v0.7/Oracle.sol)
 - Milestone 1: Create a domain model (almost an SDK with Structs, Programs, Contracts, etc.) with o1js that articulates your project's foundations.
-    * [oracle/erc677-operator](../oracles/erc677-operator)  
-    * [archived/scripts/math-job-operator](../archived/scripts/math-job-operator)  
-    * [archived/scripts/price-feed-operator](../archived/scripts/price-feed-operator)
+    * [oracle/erc677-operator](../tree/main/oracles/erc677-operator)  
+    * [archived/scripts/math-job-operator](../tree/main/archived/scripts/math-job-operator)  
+    * [archived/scripts/price-feed-operator](../tree/main/archived/scripts/price-feed-operator)
 - Milestone 2: Develop unit tests for the domain model to ensure each component works as intended.
-    * [token.test.ts](../oracles/erc677-operator/contracts/src/token.test.ts)
-    * [token-erc677.test.ts](../oracles/erc677-operator/contracts/src/token-erc677.test.ts)
+    * [token.test.ts](../tree/main/oracles/erc677-operator/contracts/src/token.test.ts)
+    * [token-erc677.test.ts](../tree/main/oracles/erc677-operator/contracts/src/token-erc677.test.ts)
 - Milestone 3: Extend the domain model to integrate it with existing projects or utilize it for a new idea. This will involve actual coding and integration tasks.
     * [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW)
 - Milestone 4: Draft comprehensive documentation. Start with the README in the main repository, then move to more detailed docs using frameworks like NextJS. Make sure you provide a clear overview, diagrams, a getting started guide, and explain the relevance of "why Mina.”
-    * [docs](../docs)
+    * [docs](../tree/main/docs)
 - Milestone 5: Incorporate integration and end-to-end tests. This ensures that the complete application or tool works seamlessly and is free of major bugs.
 - Bonus Milestone: Track and improve test coverage, targeting a specific percentage (e.g., 80% or more). Display a badge in the repository to showcase the coverage.
 - Bonus Milestone: Educational content for your contribution
