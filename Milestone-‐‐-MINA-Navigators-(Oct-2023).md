@@ -1,8 +1,8 @@
 # the zkApps Hackathon & Grant 
 
-> TBD: Best use case that suits Mina's native propoerties
+> TBD: Best use case that suits Mina's native propoerties <br/>
 > TBD: Best reuse of modular code
->> IoT: provable SW updates.
+>> IoT: provable SW updates. <br/>
 >> IoT: provable edge computations.
 
 - Milestone 0: Design a domain model.
