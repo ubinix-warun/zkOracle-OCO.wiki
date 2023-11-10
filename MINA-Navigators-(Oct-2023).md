@@ -1,28 +1,30 @@
-# Milestone -- zkOracle-OCO (Oct 2023)
+# Overview
 
 > [Mina Navigators](https://minaprotocol.com/blog/mina-navigators-zk-grants-program) is a community program to encourage exploration and innovation in the ecosystem. 
 
 [zkOracle-OCO](https://github.com/ubinix-warun/zkOracle-OCO) has joined the Mina Protocol ecosystem in the category of 'Best reuse of modular code. and extend [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) model.
 
-zkOracle-OCO is currently developing roadmaps to extend its capabilities to support Oracle's intensive models based on Erc677 (transferAndCall), which will involve many players coming together to create zkOracle and new platform that opens up new possibilities for applications such as data oracles, machine learning operators, and artificial intelligence.
+zkOracle-OCO is currently developing roadmaps to extend its capabilities to support Oracle's intensive models based on Erc677 (transferAndCall), which will involve developers coming together to create zkOracle and a new platform that opens up new possibilities for applications such as data oracles, machine learning operators, and artificial intelligence.
+
+# Milestone (Oct 2023)
 
 - Milestone 0: Design a domain model.
 
-  * A dedicated backend for fetching block events efficiently. The OCO backend can fetch events from the archive node and deliver them to Oracle contracts. This ensures that have the data they need to fulfill oracle requests promptly and accurately.
+  * A dedicated backend for fetching block events efficiently. The OCO backend can fetch events from the archive node and deliver them to Oracle contracts. This ensures that have the data they need to fulfill Oracle requests promptly and accurately.
 
   * A set of smart contracts for managing oracle contracts effectively. The zkOracle-OCO smart contracts implement all of the necessary functionality for handling oracle requests, fulfilling requests, and withdrawing funds. This makes it easy for developers to create and manage oracle contracts.
 
-- Milestone 1: Create a domain model (almost an SDK with Structs, Programs, Contracts, etc.) with o1js that articulates your project's foundations.
+- Milestone 1: Create a domain model (almost an SDK with Structs, Programs, Contracts, etc.) with o1js that articulate your project's foundations.
     * [oracles/erc677-operator](../tree/main/oracles/erc677-operator)  
       * ✅ [contracts/Erc677Contract](../tree/main/oracles/erc677-operator/contracts/src/Erc677Contract.ts)
-        * ✅ perform transferAndCall with data (json/base64).
+        * ✅ perform transferAndCall with data (JSON/base64).
         * ✅ provide Erc677Receiver and handle onTokenTransfer().
       * ✅ [contracts/OracleContract](../tree/main/oracles/erc677-operator/contracts/src/OracleContract.ts)
         * ⬜ oracleRequest() - Creates the operator request.
         * ⬜ fulfillOracleRequest() - Called by the operator to fulfill requests.
         * ⬜ cancelOracleRequest - Allows requesters to cancel requests.
         * ⬜ setFulfillmentPermission() - Sets the fulfillment permission for a given operator.
-        * ⬜ getAuthorizationStatus() - Use this to check if a operator is authorized for fulfilling requests.
+        * ⬜ getAuthorizationStatus() - Use this to check if an operator is authorized for fulfilling requests.
         * ⬜ withdraw() - Allows the operator to withdraw earned.
       * ✅ [contracts/BasicRequestClient](../tree/main/oracles/erc677-operator/contracts/src/BasicRequestClient.ts)
         * ⬜ buildBasicRequest() - Creates a request that can hold additional parameters.
@@ -45,11 +47,11 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
     * [consumer.test.ts](../tree/main/oracles/erc677-operator/contracts/src/consumer.test.ts)
 
 - Milestone 3: Extend the domain model to integrate it with existing projects or utilize it for a new idea. This will involve actual coding and integration tasks.
-    * Inspried by [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) with Off-chain worker concept but has key challenges
-      * oracle applications is that it can be difficult to fetch events from the Mina blockchain efficiently.
-      * oracle applications is that it can be difficult to manage oracle contracts.
+    * Inspired by [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) with Off-chain worker concept but has key challenges
+      * oracle applications are that it can be difficult to fetch events from the Mina blockchain efficiently.
+      * oracle applications that it can be difficult to manage oracle contracts.
 
-- Milestone 4: Draft comprehensive documentation. Start with the README in the main repository, then move to more detailed docs using frameworks like NextJS. Make sure you provide a clear overview, diagrams, a getting started guide, and explain the relevance of "why Mina.”
+- Milestone 4: Draft comprehensive documentation. Start with the README in the main repository, then move to more detailed docs using frameworks like NextJS. Make sure you provide a clear overview, diagrams, and a getting started guide, and explain the relevance of "Why Mina.”
     * [docs](../tree/main/docs)
 
 - Milestone 5: Incorporate integration and end-to-end tests. This ensures that the complete application or tool works seamlessly and is free of major bugs.
@@ -63,7 +65,7 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
 
 # Next Step
 
-> TBD: Best use case that suits Mina's native propoerties 
+> TBD: Best use case that suits Mina's native properties 
 >> IoT: provable SW updates. <br/>
 >> IoT: provable edge computations.
 
