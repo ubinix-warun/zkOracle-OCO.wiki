@@ -1,8 +1,16 @@
-# MINA Navigators (Oct 2023) -- zkOracle-OCO
+# Milestone -- zkOracle-OCO (Oct 2023)
 
-> TBD: Best use case that suits Mina's native propoerties 
+> [Mina Navigators](https://minaprotocol.com/blog/mina-navigators-zk-grants-program) is a community program to encourage exploration and innovation in the ecosystem. 
+
+[zkOracle-OCO](https://github.com/ubinix-warun/zkOracle-OCO) has joined the Mina Protocol ecosystem in the category of 'Best reuse of modular code. and extend [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) model.
+
+zkOracle-OCO is currently developing roadmaps to extend its capabilities to support Oracle's intensive models based on Erc677 (transferAndCall), which will involve many players coming together to create zkOracle and new platform that opens up new possibilities for applications such as data oracles, machine learning operators, and artificial intelligence.
 
 - Milestone 0: Design a domain model.
+
+  * A dedicated backend for fetching block events efficiently. The OCO backend can fetch events from the archive node and deliver them to Oracle contracts. This ensures that have the data they need to fulfill oracle requests promptly and accurately.
+
+  * A set of smart contracts for managing oracle contracts effectively. The zkOracle-OCO smart contracts implement all of the necessary functionality for handling oracle requests, fulfilling requests, and withdrawing funds. This makes it easy for developers to create and manage oracle contracts.
 
 - Milestone 1: Create a domain model (almost an SDK with Structs, Programs, Contracts, etc.) with o1js that articulates your project's foundations.
     * [oracles/erc677-operator](../tree/main/oracles/erc677-operator)  
@@ -21,8 +29,15 @@
         * ⬜ sendOracleRequest() - Creates a request to the stored oracle address.
         * ⬜ setOracleContract() - Sets the stored oracle address.
       * ⬜ [backends/fetcher](../tree/main/oracles/erc677-operator/backends/fetcher)
+        * ⬜ fetchOracleRequest() - Fetch block's event from MINA archive node.
+        * ⬜ handleJob_Price_MINAUSDT() - Handle MINA price in USDT.
+        * ⬜ feedOracleRequestWithSigner() - Feed result's job to Signer.
       * ⬜ [backends/signer](../tree/main/oracles/erc677-operator/backends/signer) 
+        * ⬜ fulfillOracleRequest() - Call fulfill function with signature.
       * ⬜ [ui/data-feeds](../tree/main/oracles/erc677-operator/ui/data-feeds)
+        * ⬜ api/datafeeds-provider() - Fetch block's event from Consumer.
+        * ⬜ lib/datafeeds-provider() - Handle datafeeds on NextJS component.
+        * ⬜ component/datafeeds() - Render from on-chain data.
 
 - Milestone 2: Develop unit tests for the domain model to ensure each component works as intended.
     * [token.test.ts](../tree/main/oracles/erc677-operator/contracts/src/token.test.ts)
@@ -30,7 +45,9 @@
     * [consumer.test.ts](../tree/main/oracles/erc677-operator/contracts/src/consumer.test.ts)
 
 - Milestone 3: Extend the domain model to integrate it with existing projects or utilize it for a new idea. This will involve actual coding and integration tasks.
-    * [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW)
+    * Inspried by [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) with Off-chain worker concept but has key challenges
+      * oracle applications is that it can be difficult to fetch events from the Mina blockchain efficiently.
+      * oracle applications is that it can be difficult to manage oracle contracts.
 
 - Milestone 4: Draft comprehensive documentation. Start with the README in the main repository, then move to more detailed docs using frameworks like NextJS. Make sure you provide a clear overview, diagrams, a getting started guide, and explain the relevance of "why Mina.”
     * [docs](../tree/main/docs)
@@ -46,7 +63,7 @@
 
 # Next Step
 
-> TBD: Best reuse of modular code
+> TBD: Best use case that suits Mina's native propoerties 
 >> IoT: provable SW updates. <br/>
 >> IoT: provable edge computations.
 
