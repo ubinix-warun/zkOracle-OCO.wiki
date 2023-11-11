@@ -4,6 +4,8 @@
 
 [zkOracle-OCO](https://github.com/ubinix-warun/zkOracle-OCO) has joined the Mina Protocol ecosystem in the category of 'Best reuse of modular code. and extend [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) model.
 
+<img src="https://user-images.githubusercontent.com/3756229/282212820-75b86ff9-11ff-4cd1-bbed-f3845a74352c.png" width="90%"/><br/>
+
 zkOracle-OCO is currently developing roadmaps to extend its capabilities to support Oracle's intensive models based on Erc677 (transferAndCall), which will involve developers coming together to create zkOracle and a new platform that opens up new possibilities for applications such as data oracles, machine learning operators, and artificial intelligence.
 
 # Milestone (Oct 2023)
@@ -29,6 +31,7 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
       * ✅ [contracts/BasicRequestClient](../tree/main/oracles/erc677-operator/contracts/src/BasicRequestClient.ts)
         * ⬜ buildBasicRequest() - Creates a request that can hold additional parameters.
         * ⬜ sendOracleRequest() - Creates a request to the stored oracle address.
+        * ⬜ onFulfillRequest() - Request callback from Oracle fulfillment.
         * ⬜ setOracleContract() - Sets the stored oracle address.
       * ⬜ [backends/fetcher](../tree/main/oracles/erc677-operator/backends/fetcher)
         * ⬜ fetchOracleRequest() - Fetch block's event from MINA archive node.
