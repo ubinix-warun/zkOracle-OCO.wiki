@@ -2,7 +2,7 @@
 
 > [Mina Navigators](https://minaprotocol.com/blog/mina-navigators-zk-grants-program) is a community program to encourage exploration and innovation in the ecosystem. 
 
-[zkOracle-OCO](https://github.com/ubinix-warun/zkOracle-OCO) has joined the Mina Protocol ecosystem in the category of 'Best reuse of modular code. and extend [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) model.
+[zkOracle-OCO](https://github.com/ubinix-warun/zkOracle-OCO) has joined the Mina Protocol ecosystem in the category of 'Best reuse of modular code' and extend [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) model.
 
 <img src="https://user-images.githubusercontent.com/3756229/282212820-75b86ff9-11ff-4cd1-bbed-f3845a74352c.png" width="90%"/><br/>
 
@@ -47,7 +47,7 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
 - Milestone 2: Develop unit tests for the domain model to ensure each component works as intended.
     * [token.test.ts](../tree/main/oracles/erc677-operator/contracts/src/token.test.ts)
     * [token-erc677.test.ts](../tree/main/oracles/erc677-operator/contracts/src/token-erc677.test.ts)
-    * [consumer.test.ts](../tree/main/oracles/erc677-operator/contracts/src/consumer.test.ts)
+    * [consumer-basicReq.test.ts](../tree/main/oracles/erc677-operator/contracts/src/consumer-basicReq.test.ts)
 
 - Milestone 3: Extend the domain model to integrate it with existing projects or utilize it for a new idea. This will involve actual coding and integration tasks.
     * Inspired by [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) with Off-chain worker concept but has key challenges
