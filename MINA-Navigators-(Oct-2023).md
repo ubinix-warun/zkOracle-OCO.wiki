@@ -61,7 +61,9 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
 
 - Milestone 5: Incorporate integration and end-to-end tests. This ensures that the complete application or tool works seamlessly and is free of major bugs.
 
-- Bonus Milestone: Track and improve test coverage, targeting a specific percentage (e.g., 80% or more). Display a badge in the repository to showcase the coverage.
+- Bonus Milestone: Track and improve test coverage, targeting a specific percentage (e.g., 80% or more). Display a badge in the repository to showcase the coverage. <br/>
+    * [![CI](https://github.com/ubinix-warun/zkOracle-OCO/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ubinix-warun/zkOracle-OCO/actions/workflows/ci.yml) ✅
+    * [![Coverage](https://raw.githubusercontent.com/ubinix-warun/zkOracle-OCO/gh-pages/badges.svg)](https://ubinix-warun.github.io/zkOracle-OCO/lcov-report) ✅
 
 - Bonus Milestone: Educational content for your contribution
     - Example: A YouTube tutorial or blog that walks through your development process, how to use the application or tool, how you can build on top of it, etc…
