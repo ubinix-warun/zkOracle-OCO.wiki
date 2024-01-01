@@ -8,8 +8,6 @@
 
 zkOracle-OCO is currently developing roadmaps to extend its capabilities to support Oracle's intensive models based on Erc677 (transferAndCall), which will involve developers coming together to create zkOracle and a new platform that opens up new possibilities for applications such as data oracles, machine learning operators, and artificial intelligence.
 
-# Sprint 1 (Nov 2023)
-
 # Milestone (Oct 2023)
 
 - Milestone 0: Design a domain model.
