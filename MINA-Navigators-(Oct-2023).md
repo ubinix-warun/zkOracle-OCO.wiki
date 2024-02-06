@@ -15,12 +15,14 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
   * A dedicated backend for fetching block events efficiently. The OCO backend can fetch events from the archive node and deliver them to Oracle contracts. This ensures that have the data they need to fulfill Oracle requests promptly and accurately.
 
   * A set of smart contracts for managing oracle contracts effectively. The zkOracle-OCO smart contracts implement all of the necessary functionality for handling oracle requests, fulfilling requests, and withdrawing funds. This makes it easy for developers to create and manage oracle contracts.
+    * [OpenNautilus | contracts](https://github.com/zkoracle/opennautilus-contacts)
 
 - Milestone 1: Create a domain model (almost an SDK with Structs, Programs, Contracts, etc.) with o1js that articulate your project's foundations.
     * [oracles/erc677-operator](../tree/main/oracles/erc677-operator)  
       * ✅ [contracts/Erc677Contract](../tree/main/oracles/erc677-operator/contracts/src/Erc677Contract.ts)
+        * ✅ perform Mint/Burn token for Account/zkApps.
         * ✅ perform transferAndCall with data (JSON/base64).
-        * ✅ provide Erc677Receiver and handle onTokenTransfer().
+        * 🟨 provide Erc677Receiver and handle onTokenTransfer().
       * ✅ [contracts/OracleContract](../tree/main/oracles/erc677-operator/contracts/src/OracleContract.ts)
         * ⬜ oracleRequest() - Creates the operator request.
         * ⬜ fulfillOracleRequest() - Called by the operator to fulfill requests.
@@ -45,9 +47,10 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
         * ⬜ component/datafeeds() - Render from on-chain data.
 
 - Milestone 2: Develop unit tests for the domain model to ensure each component works as intended.
-    * [token.test.ts](../tree/main/oracles/erc677-operator/contracts/src/token.test.ts)
-    * [token-erc677.test.ts](../tree/main/oracles/erc677-operator/contracts/src/token-erc677.test.ts)
-    * [consumer-basicReq.test.ts](../tree/main/oracles/erc677-operator/contracts/src/consumer-basicReq.test.ts)
+    * [OpenNautilus | contracts](https://github.com/zkoracle/opennautilus-contacts)
+      * [BasicTokenContract.test.ts](https://github.com/zkoracle/opennautilus-contacts/blob/main/src/token/BasicTokenContract.test.ts)
+      * [Erc20Token.test.ts](https://github.com/zkoracle/opennautilus-contacts/blob/main/src/token/Erc20Token.test.ts)
+      * [Erc677Token.test.ts](https://github.com/zkoracle/opennautilus-contacts/blob/main/src/token/Erc677Token.test.ts)
 
 - Milestone 3: Extend the domain model to integrate it with existing projects or utilize it for a new idea. This will involve actual coding and integration tasks.
     * Inspired by [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) with Off-chain worker concept but has key challenges
