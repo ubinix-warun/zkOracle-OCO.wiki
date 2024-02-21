@@ -24,16 +24,16 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
         * ✅ perform transferAndCall with data (JSON/base64).
         * 🟨 provide Erc677Receiver and handle onTokenTransfer().
       * ✅ [contracts/OracleContract](../tree/main/oracles/erc677-operator/contracts/src/OracleContract.ts)
-        * ⬜ oracleRequest() - Creates the operator request.
+        * ✅ oracleRequest() - Creates the operator request.
         * ⬜ fulfillOracleRequest() - Called by the operator to fulfill requests.
         * ⬜ cancelOracleRequest - Allows requesters to cancel requests.
         * ⬜ setFulfillmentPermission() - Sets the fulfillment permission for a given operator.
         * ⬜ getAuthorizationStatus() - Use this to check if an operator is authorized for fulfilling requests.
         * ⬜ withdraw() - Allows the operator to withdraw earned.
       * ✅ [contracts/BasicRequestClient](../tree/main/oracles/erc677-operator/contracts/src/BasicRequestClient.ts)
-        * ⬜ buildBasicRequest() - Creates a request that can hold additional parameters.
-        * ⬜ sendOracleRequest() - Creates a request to the stored oracle address.
-        * ⬜ onFulfillRequest() - Request callback from Oracle fulfillment.
+        * ✅ buildBasicRequest() - Creates a request that can hold additional parameters.
+        * ✅ sendOracleRequest() - Creates a request to the stored oracle address.
+        * ✅ onFulfillRequest() - Request callback from Oracle fulfillment.
         * ⬜ setOracleContract() - Sets the stored oracle address.
       * ⬜ [backends/fetcher](../tree/main/oracles/erc677-operator/backends/fetcher)
         * ⬜ fetchOracleRequest() - Fetch block's event from MINA archive node.
