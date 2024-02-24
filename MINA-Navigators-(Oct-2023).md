@@ -23,20 +23,20 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
         * ✅ perform Mint/Burn token for Account/zkApps.
         * ✅ perform transferAndCall with data (JSON/base64).
         * 🟨 provide Erc677Receiver and handle onTokenTransfer().
-      * ✅ [contracts/OracleContract](../tree/main/oracles/erc677-operator/contracts/src/OracleContract.ts)
+      * ✅ [contracts/OracleContract](https://github.com/zkoracle/opennautilus-contacts/src/zkapp/OracleContract.ts)
         * ✅ oracleRequest() - Creates the operator request.
-        * ⬜ fulfillOracleRequest() - Called by the operator to fulfill requests.
+        * 🟨 fulfillOracleRequest() - Called by the operator to fulfill requests.
         * ⬜ cancelOracleRequest - Allows requesters to cancel requests.
         * ⬜ setFulfillmentPermission() - Sets the fulfillment permission for a given operator.
         * ⬜ getAuthorizationStatus() - Use this to check if an operator is authorized for fulfilling requests.
         * ⬜ withdraw() - Allows the operator to withdraw earned.
-      * ✅ [contracts/BasicRequestClient](../tree/main/oracles/erc677-operator/contracts/src/BasicRequestClient.ts)
+      * ✅ [contracts/BasicRequestClient](https://github.com/zkoracle/opennautilus-contacts/src/zkapp/BasicRequestClient.ts)
         * ✅ buildBasicRequest() - Creates a request that can hold additional parameters.
         * ✅ sendOracleRequest() - Creates a request to the stored oracle address.
         * ✅ onFulfillRequest() - Request callback from Oracle fulfillment.
         * ⬜ setOracleContract() - Sets the stored oracle address.
       * ⬜ [backends/fetcher](../tree/main/oracles/erc677-operator/backends/fetcher)
-        * ⬜ fetchOracleRequest() - Fetch block's event from MINA archive node.
+        * 🟨 fetchOracleRequest() - Fetch block's event from MINA archive node.
         * ⬜ handleJob_Price_MINAUSDT() - Handle MINA price in USDT.
         * ⬜ feedOracleRequestWithSigner() - Feed result's job to Signer.
       * ⬜ [backends/signer](../tree/main/oracles/erc677-operator/backends/signer) 
