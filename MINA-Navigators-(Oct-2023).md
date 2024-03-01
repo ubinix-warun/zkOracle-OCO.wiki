@@ -18,29 +18,30 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
     * [OpenNautilus | contracts](https://github.com/zkoracle/opennautilus-contacts)
 
 - Milestone 1: Create a domain model (almost an SDK with Structs, Programs, Contracts, etc.) with o1js that articulate your project's foundations.
+    * [OpenNautilus | contracts](https://github.com/zkoracle/opennautilus-contacts)
+      * ✅ [contracts/OracleContract](https://github.com/zkoracle/opennautilus-contacts/blob/main/src/zkapp/OracleContract.ts)
+        * ✅ oracleRequest() - Creates the operator request.
+        * ✅ fulfillOracleRequest() - Called by the operator to fulfill requests.
+        * ⬜ cancelOracleRequest - Allows requesters to cancel requests.
+        * ⬜ setFulfillmentPermission() - Sets the fulfillment permission for a given operator.
+        * ⬜ getAuthorizationStatus() - Use this to check if an operator is authorized for fulfilling requests.
+        * ⬜ withdraw() - Allows the operator to withdraw earned.
+      * ✅ [contracts/BasicRequestClient](https://github.com/zkoracle/opennautilus-contacts/blob/main/src/zkapp/BasicRequestClient.ts)
+        * ✅ buildBasicRequest() - Creates a request that can hold additional parameters.
+        * ✅ sendOracleRequest() - Creates a request to the stored oracle address.
+        * ✅ onFulfillRequest() - Request callback from Oracle fulfillment.
+        * ✅ setOracleContract() - Sets the stored oracle address.
     * [oracles/erc677-operator](../tree/main/oracles/erc677-operator)  
       * ✅ [contracts/Erc677Contract](../tree/main/oracles/erc677-operator/contracts/src/Erc677Contract.ts)
         * ✅ perform Mint/Burn token for Account/zkApps.
         * ✅ perform transferAndCall with data (JSON/base64).
         * 🟨 provide Erc677Receiver and handle onTokenTransfer().
-      * ✅ [contracts/OracleContract](https://github.com/zkoracle/opennautilus-contacts/src/zkapp/OracleContract.ts)
-        * ✅ oracleRequest() - Creates the operator request.
-        * 🟨 fulfillOracleRequest() - Called by the operator to fulfill requests.
-        * ⬜ cancelOracleRequest - Allows requesters to cancel requests.
-        * ⬜ setFulfillmentPermission() - Sets the fulfillment permission for a given operator.
-        * ⬜ getAuthorizationStatus() - Use this to check if an operator is authorized for fulfilling requests.
-        * ⬜ withdraw() - Allows the operator to withdraw earned.
-      * ✅ [contracts/BasicRequestClient](https://github.com/zkoracle/opennautilus-contacts/src/zkapp/BasicRequestClient.ts)
-        * ✅ buildBasicRequest() - Creates a request that can hold additional parameters.
-        * ✅ sendOracleRequest() - Creates a request to the stored oracle address.
-        * ✅ onFulfillRequest() - Request callback from Oracle fulfillment.
-        * ⬜ setOracleContract() - Sets the stored oracle address.
       * ⬜ [backends/fetcher](../tree/main/oracles/erc677-operator/backends/fetcher)
         * 🟨 fetchOracleRequest() - Fetch block's event from MINA archive node.
-        * ⬜ handleJob_Price_MINAUSDT() - Handle MINA price in USDT.
+        * 🟨 handleJob_Price_MINAUSDT() - Handle MINA price in USDT.
         * ⬜ feedOracleRequestWithSigner() - Feed result's job to Signer.
       * ⬜ [backends/signer](../tree/main/oracles/erc677-operator/backends/signer) 
-        * ⬜ fulfillOracleRequest() - Call fulfill function with signature.
+        * 🟨 fulfillOracleRequest() - Call fulfill function with signature.
       * ⬜ [ui/data-feeds](../tree/main/oracles/erc677-operator/ui/data-feeds)
         * ⬜ api/datafeeds-provider() - Fetch block's event from Consumer.
         * ⬜ lib/datafeeds-provider() - Handle datafeeds on NextJS component.
@@ -51,6 +52,7 @@ zkOracle-OCO is currently developing roadmaps to extend its capabilities to supp
       * [BasicTokenContract.test.ts](https://github.com/zkoracle/opennautilus-contacts/blob/main/src/token/BasicTokenContract.test.ts)
       * [Erc20Token.test.ts](https://github.com/zkoracle/opennautilus-contacts/blob/main/src/token/Erc20Token.test.ts)
       * [Erc677Token.test.ts](https://github.com/zkoracle/opennautilus-contacts/blob/main/src/token/Erc677Token.test.ts)
+      * [BasicRequestClient.test.ts](https://github.com/zkoracle/opennautilus-contacts/blob/main/src/zkapp/BasicRequestClient.test.ts)
 
 - Milestone 3: Extend the domain model to integrate it with existing projects or utilize it for a new idea. This will involve actual coding and integration tasks.
     * Inspired by [zkOracle-OFW](https://github.com/ubinix-warun/zkOracle-OCW) with Off-chain worker concept but has key challenges
